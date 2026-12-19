@@ -314,20 +314,17 @@ RETURN
 ```
 excel-sql-powerbi-world-happiness-report-analysis/
 ├── README.md
-├── .gitignore
 ├── data/
 │   └── happy_clean.csv        (cleaned data, 2,363 rows)
 ├── excel/
 │   ├── World_Happiness_Analysis.xlsx
-│   └── World_Happiness_Cleaning_Log.csv
 ├── sql/
 │   ├── queries.sql
 │   └── images/                (8 query result screenshots)
 └── powerbi/
     ├── World_Happiness_Dashboard.pbix
     ├── Happiness_Dashboard_2023.pdf
-    ├── Happiness_Dashboard_2023.png
-    └── Happiness_Dashboard_Background.png
+    └── Happiness_Dashboard_2023.png 
 ```
 
 ## ▶️ How to Reproduce
