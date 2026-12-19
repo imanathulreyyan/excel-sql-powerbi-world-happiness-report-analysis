@@ -83,8 +83,6 @@ Columns added in Excel: `Region`, `Record Status`, `Happiness Band` and `Period`
 
 ## 🧹 Data Cleaning
 
-Every step is recorded in [`excel/World_Happiness_Cleaning_Log.csv`](excel/World_Happiness_Cleaning_Log.csv) and in the `Cleaning_Log` sheet of the workbook.
-
 | Step | Action | Result |
 |---|---|---|
 | 1 | Loaded the CSV with encoding 1252 Western European so accented names read correctly | 2,363 rows, 11 columns |
@@ -112,7 +110,7 @@ Decisions and checks:
 
 ## 📊 Stage 1: Excel
 
-File: `excel/World_Happiness_Analysis.xlsx`
+File: [`excel/World_Happiness_Analysis.xlsx`](excel/World_Happiness_Analysis.xlsx)
 
 The data is an Excel Table named `tblHappiness` on the `happy_raw` sheet. A second table, `tblRegion`, holds the region lookup. Seven PivotTables sit on the analysis sheet, an `Insights` sheet holds the correlations and a `Cleaning_Log` sheet holds the 13 steps.
 
@@ -155,20 +153,20 @@ Import `data/happy_clean.csv` into DB Browser for SQLite as `happy_import` with 
 | 1.2 | Size | 2,363 rows, 165 countries, 2005 to 2023, 10 regions |
 | 1.3 | Coverage per year | How many countries are measured each year |
 | 1.4 | Missing values | Blank count for every indicator |
-| 2.1 | Overall happiness | [Screenshot](sql/images/2_1_overall_happiness.png) |
+| 2.1 | Overall happiness | [Overall happiness](sql/images/2_1_overall_happiness.png) |
 | 2.2 | Bands in 2023 | Countries per happiness band |
-| 2.3 | Yearly trend | [Screenshot](sql/images/2_3_yearly_trend.png) with `LAG` |
-| 2.4 | Top 10 countries | [Screenshot](sql/images/2_4_top_10_countries.png) |
+| 2.3 | Yearly trend | [Yearly trend](sql/images/2_3_yearly_trend.png) with `LAG` |
+| 2.4 | Top 10 countries | [Top 10 countries](sql/images/2_4_top_10_countries.png) |
 | 2.5 | Bottom 10 countries | Lowest scores in 2023 |
-| 3.1 | Average by region | [Screenshot](sql/images/3_1_region_average.png) |
+| 3.1 | Average by region | [Average by region](sql/images/3_1_region_average.png) |
 | 3.2 | Happiest country per region | `RANK() OVER (PARTITION BY ...)` |
-| 4.1 | Factor averages by band | [Screenshot](sql/images/4_1_factor_averages_by_band.png) |
-| 4.2 | Income quartiles | [Screenshot](sql/images/4_2_income_quartiles.png) with `NTILE(4)` |
+| 4.1 | Factor averages by band | [Factor averages by band](sql/images/4_1_factor_averages_by_band.png) |
+| 4.2 | Income quartiles | [Income quartiles](sql/images/4_2_income_quartiles.png) with `NTILE(4)` |
 | 4.3 | Social support quartiles | Happiness by social support quartile |
 | 4.4 | Life expectancy quartiles | Happiness by life expectancy quartile |
-| 4.5 | R-squared per factor | [Screenshot](sql/images/4_5_r_squared.png) |
+| 4.5 | R-squared per factor | [R-squared per factor](sql/images/4_5_r_squared.png) |
 | 4.6 | Rich but not happy, and the reverse | Income half against happiness half (2023) |
-| 4.7 | Countries that beat their income | [Screenshot](sql/images/4_7_beat_their_income.png) |
+| 4.7 | Countries that beat their income | [Countries that beat their income](sql/images/4_7_beat_their_income.png) |
 | 5.1 | Biggest improvers | 2011 against 2023 |
 | 5.2 | Biggest decliners | 2011 against 2023 |
 | 5.3 | Sri Lanka against South Asia and the world | Year-by-year comparison |
@@ -261,7 +259,7 @@ Countries in the lower half for income but the upper half for happiness.
 
 ## 📉 Stage 3: Power BI
 
-Files: `powerbi/World_Happiness_Dashboard.pbix`, [`powerbi/Happiness_Dashboard_2023.pdf`](powerbi/Happiness_Dashboard_2023.pdf), [`powerbi/Happiness_Dashboard_2023.png`](powerbi/Happiness_Dashboard_2023.png) and the canvas image [`powerbi/Happiness_Dashboard_Background.png`](powerbi/Happiness_Dashboard_Background.png)
+Files: [`powerbi/World_Happiness_Dashboard.pbix`](powerbi/World_Happiness_Dashboard.pbix), [`powerbi/Happiness_Dashboard_2023.pdf`](powerbi/Happiness_Dashboard_2023.pdf) and [`powerbi/Happiness_Dashboard_2023.png`](powerbi/Happiness_Dashboard_2023.png)  
 
 A one-page dashboard built on the cleaned data (2,363 country-years) with a custom yellow and white canvas.
 
@@ -356,4 +354,4 @@ BSc Applied Data Analytics, University of Colombo
 
 🔗 [LinkedIn](https://www.linkedin.com/in/imanathul-reyyan) · 🌐 [Portfolio](https://imanathulreyyan.github.io)
 
-*Data: World Happiness Report 2005-2024, Kaggle (CC0).*
+**
